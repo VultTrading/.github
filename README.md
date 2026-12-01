@@ -1,1 +1,1 @@
-# VultTraing
+# VultTrading
